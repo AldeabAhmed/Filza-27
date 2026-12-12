@@ -1,0 +1,8 @@
+Package: com.filza27.escaper
+Name: Filza-27
+Version: 3.0.0
+Architecture: iphoneos-arm64
+Description: Filza-27 - Filza sandbox escape. Gives Filza read/write access to the mobile-owned /private/var subtrees (Containers, Media, Library) on iOS 15.0-27.3 via hotd0g/blobswap, and full kernel-level access on the iOS versions supported by the DarkSword kernel exploit.
+Maintainer: Filza-27
+Author: Filza-27
+Section: Tweaks

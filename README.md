@@ -1,25 +1,34 @@
-GeoFilza for iOS 12.1.3 to 12.2 (A9 -> A11)
-by GeoSn0w (@FCE365)
+# Filza-27
 
-This is pretty much Filza, the File Manager from Cydia. Escapes the Sandbox / Gets ROOT so that you can edit files with it and stuff.
+A modified version of Filza Jailed that works with the new sandbox escape on **iOS 27.x**. It gives Filza read/write access to the mobile-owned paths of `/private/var` — no jailbreak and no root access.
 
-* v1.1 - First release for iOS 12.1.3 / 12.2
+## About
 
-It can write to /var/ and /tmp and it can read from anywhere. Enjoy
+- Works on iOS 27.x through the hotd0g / blobswap sandbox escape.
+- Read/write: app containers, App Groups, Media and Library.
+- Root-owned paths stay blocked.
+- Based on Filza Jailed by 34306.
 
-### Me:
-<ul>
-  <li>GeoSn0w on Twitter: <a href="twitter.com/FCE365">@FCE365</a></li>
-  <li>My YouTube channel: <a href="youtube.com/fce365official">iDevice Central</li>
-</ul>
+## Build
 
-### Credits:
-<ul>
-  <li> Ned Williamson for the tfp0 exploit </li>  
-</ul>
+Requires Theos and an Apple Development signing identity.
 
-### My Websites
-* <a href="https://idevicecentral.com">Latest iOS 16 Jailbreak News</a>
-* <a href="https://geosn0w.com">GeoSn0w's Blog</a>
-* <a href="https://jailbreak.fce365.info">iOS Jailbreak Forum</a>
-* <a href="https://gsmbypass.com">Latest FRP Bypass Tools & Guides</a>
+```bash
+export THEOS=/opt/theos
+cd Filza27Tweak && make -j4
+cd ../build-jailed && ./repack.sh
+```
+
+`repack.sh` signs the app and installs it with `xcrun devicectl`.
+
+## Credit
+
+Thanks to **Simon Münch (lostfnm)** for the hotd0g sandbox escape — [X](https://x.com/lost_fnm) · [GitHub](https://github.com/lostfnm/)
+
+Thanks to **rooootdev** for blobswap — [X](https://x.com/rooootdev) · [GitHub](https://github.com/rooootdev)
+
+Thanks to **[34306/FilzaJailedDS](https://github.com/34306/FilzaJailedDS)**.
+
+## License
+
+GNU General Public License v3 — see [LICENSE](LICENSE).

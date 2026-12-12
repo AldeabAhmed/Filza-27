@@ -1,0 +1,21 @@
+# Build artifacts
+build/
+DerivedData/
+*.xcuserstate
+.theos/
+packages/
+
+# Local, user-supplied Filza IPA and repack output (do not redistribute)
+build-jailed/FilzaOrig/
+build-jailed/Build/
+*.ipa
+*.deb
+
+# Local reference checkouts of upstream exploits (not part of this project)
+_research/
+
+# macOS / editor noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
